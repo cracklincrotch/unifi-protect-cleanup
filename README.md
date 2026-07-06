@@ -98,6 +98,10 @@ consoles:
 Foreign keys were checked: unlinking/soft-deleting fires no destructive
 cascade, and favorites/saved clips are never collateral.
 
+**Full internals** — the query-anchor table, which detection types actually
+ghost, the `/root` revert trap, `detectedAt`-vs-`createdAt`, and the FK
+analysis — are in **[docs/how-it-works.md](docs/how-it-works.md)**.
+
 ## When `clean-orphaned-faces.sh` will *not* help
 
 It removes **orphans** (samples older than your oldest recording). It will

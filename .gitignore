@@ -1,0 +1,10 @@
+# backups + revert scripts written by the tools (may contain your data)
+protect-cleanup-backups/
+*.dump
+*.csv
+*.psv
+
+# stray data / OS cruft
+*.tgz
+*.tar.gz
+.DS_Store
